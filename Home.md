@@ -3,6 +3,7 @@ Follow setup instructions here
 https://github.com/dczulada/clinical_quality_language/tree/master/Src/java
 
 This step will compile the code. (Note, all these commands will be run in the **clinical_quality_language/Src/java** directory)
+You will want to make sure you are on the **refine_data_requirement_parsing** branch for the updated code.
 
 `./gradlew build`
 
